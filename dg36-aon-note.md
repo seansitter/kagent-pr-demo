@@ -1,0 +1,1 @@
+Lane D DG-36 step 3 fixture: always-on agent PR through the Ask flow (2026-12-10). Safe to close.
